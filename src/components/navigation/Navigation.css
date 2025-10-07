@@ -30,3 +30,11 @@ ul {
     justify-content: space-between;
     align-items: center;
 }
+
+.active {
+    border-bottom: 2px solid white;
+}
+
+.not-active {
+    border-bottom: 2px solid transparent;
+}
